@@ -719,23 +719,6 @@
           }
         ],
         "yearly_price": 25
-      },
-      {
-        "id": 3880,
-        "name": "Black Week Jahres-Abo",
-        "price": 19,
-        "currency": "EUR",
-        "period": "year",
-        "short_description": "",
-        "popular": false,
-        "plan_items": [
-          {
-            "vehicle_type": "bike",
-            "time_limit": null,
-            "custom_price": null,
-            "custom_step": null
-          }
-        ]
       }
     ],
     "justRide": [
@@ -3155,23 +3138,6 @@
           }
         ],
         "yearly_price": 25
-      },
-      {
-        "id": 3880,
-        "name": "Black Week Jahres-Abo",
-        "price": 19,
-        "currency": "EUR",
-        "period": "year",
-        "short_description": "",
-        "popular": false,
-        "plan_items": [
-          {
-            "vehicle_type": "bike",
-            "time_limit": null,
-            "custom_price": null,
-            "custom_step": null
-          }
-        ]
       }
     ],
     "justRide": [
