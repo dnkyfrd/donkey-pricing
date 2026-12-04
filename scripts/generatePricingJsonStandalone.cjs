@@ -13,7 +13,11 @@ const cityData = rawCities.map((c) => {
     city_app_id: c.city_app_id,
     account_id: c.account_id,
     memberships_api_url: `https://stables.donkey.bike/api/public/plans?location=${loc}&country_code=${c.country}`,
-    just_ride_api_url: `https://stables.donkey.bike/api/public/pricings?pricing_type=location&location=${loc}`,
+    // With a pinned account, ask for that account's pricing: a location lookup uses the
+    // nearest hub's account, which can be a partner (e.g. Turku Cargo in Turku).
+    just_ride_api_url: c.account_id != null
+      ? `https://stables.donkey.bike/api/public/pricings?pricing_type=account&account_id=${c.account_id}`
+      : `https://stables.donkey.bike/api/public/pricings?pricing_type=location&location=${loc}`,
     day_deals_api_url: `https://stables.donkey.bike/api/public/nearby?location=${loc}&filter_type=radius&radius=${c.radius}`,
   };
 });
