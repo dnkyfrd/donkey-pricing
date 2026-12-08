@@ -122,6 +122,23 @@
         "title": "Pedal bike"
       },
       {
+        "id": 319,
+        "vehicle_type": "bike",
+        "duration": "PT1440M",
+        "free_time": {
+          "bike": "PT3600S"
+        },
+        "price": "4.0",
+        "currency": "EUR",
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 24,
+        "title": "Pedal bike"
+      },
+      {
         "id": 323,
         "vehicle_type": "bike",
         "duration": "PT4320M",
@@ -136,6 +153,40 @@
         "auto_renewable": false,
         "bike_type": "bike",
         "duration_hours": 72,
+        "title": "Pedal bike"
+      },
+      {
+        "id": 320,
+        "vehicle_type": "bike",
+        "duration": "PT4320M",
+        "free_time": {
+          "bike": "PT10800S"
+        },
+        "price": "8.0",
+        "currency": "EUR",
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 72,
+        "title": "Pedal bike"
+      },
+      {
+        "id": 321,
+        "vehicle_type": "bike",
+        "duration": "PT43200M",
+        "free_time": {
+          "bike": "PT18000S"
+        },
+        "price": "10.0",
+        "currency": "EUR",
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 720,
         "title": "Pedal bike"
       },
       {
@@ -157,6 +208,23 @@
       },
       {
         "id": 180,
+        "vehicle_type": "bike",
+        "duration": "PT1440M",
+        "free_time": {
+          "bike": "PT86400S"
+        },
+        "price": "15.0",
+        "currency": "EUR",
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 24,
+        "title": "Pedal bike"
+      },
+      {
+        "id": 181,
         "vehicle_type": "bike",
         "duration": "PT1440M",
         "free_time": {
@@ -236,6 +304,23 @@
         "title": "Pedal bike"
       },
       {
+        "id": 319,
+        "vehicle_type": "bike",
+        "duration": "PT1440M",
+        "free_time": {
+          "bike": "PT3600S"
+        },
+        "price": "4.0",
+        "currency": "EUR",
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 24,
+        "title": "Pedal bike"
+      },
+      {
         "id": 323,
         "vehicle_type": "bike",
         "duration": "PT4320M",
@@ -250,6 +335,40 @@
         "auto_renewable": false,
         "bike_type": "bike",
         "duration_hours": 72,
+        "title": "Pedal bike"
+      },
+      {
+        "id": 320,
+        "vehicle_type": "bike",
+        "duration": "PT4320M",
+        "free_time": {
+          "bike": "PT10800S"
+        },
+        "price": "8.0",
+        "currency": "EUR",
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 72,
+        "title": "Pedal bike"
+      },
+      {
+        "id": 321,
+        "vehicle_type": "bike",
+        "duration": "PT43200M",
+        "free_time": {
+          "bike": "PT18000S"
+        },
+        "price": "10.0",
+        "currency": "EUR",
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 720,
         "title": "Pedal bike"
       },
       {
@@ -271,6 +390,23 @@
       },
       {
         "id": 180,
+        "vehicle_type": "bike",
+        "duration": "PT1440M",
+        "free_time": {
+          "bike": "PT86400S"
+        },
+        "price": "15.0",
+        "currency": "EUR",
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 24,
+        "title": "Pedal bike"
+      },
+      {
+        "id": 181,
         "vehicle_type": "bike",
         "duration": "PT1440M",
         "free_time": {
@@ -350,6 +486,23 @@
         "title": "Pedal bike"
       },
       {
+        "id": 319,
+        "vehicle_type": "bike",
+        "duration": "PT1440M",
+        "free_time": {
+          "bike": "PT3600S"
+        },
+        "price": "4.0",
+        "currency": "EUR",
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 24,
+        "title": "Pedal bike"
+      },
+      {
         "id": 323,
         "vehicle_type": "bike",
         "duration": "PT4320M",
@@ -364,6 +517,40 @@
         "auto_renewable": false,
         "bike_type": "bike",
         "duration_hours": 72,
+        "title": "Pedal bike"
+      },
+      {
+        "id": 320,
+        "vehicle_type": "bike",
+        "duration": "PT4320M",
+        "free_time": {
+          "bike": "PT10800S"
+        },
+        "price": "8.0",
+        "currency": "EUR",
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 72,
+        "title": "Pedal bike"
+      },
+      {
+        "id": 321,
+        "vehicle_type": "bike",
+        "duration": "PT43200M",
+        "free_time": {
+          "bike": "PT18000S"
+        },
+        "price": "10.0",
+        "currency": "EUR",
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 720,
         "title": "Pedal bike"
       },
       {
@@ -385,6 +572,23 @@
       },
       {
         "id": 180,
+        "vehicle_type": "bike",
+        "duration": "PT1440M",
+        "free_time": {
+          "bike": "PT86400S"
+        },
+        "price": "15.0",
+        "currency": "EUR",
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 24,
+        "title": "Pedal bike"
+      },
+      {
+        "id": 181,
         "vehicle_type": "bike",
         "duration": "PT1440M",
         "free_time": {
@@ -2185,7 +2389,7 @@
     ],
     "justRide": [
       {
-        "id": 632,
+        "id": 732,
         "vehicle_type": "bike",
         "currency": "EUR",
         "strategy": "per_interval_billing",
@@ -2215,7 +2419,24 @@
         },
         "price": "4.0",
         "currency": "EUR",
-        "account_id": 865,
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 24,
+        "title": "Pedal bike"
+      },
+      {
+        "id": 322,
+        "vehicle_type": "bike",
+        "duration": "PT1440M",
+        "free_time": {
+          "bike": "PT3600S"
+        },
+        "price": "4.0",
+        "currency": "EUR",
+        "account_id": 896,
         "tag": null,
         "name": null,
         "auto_renewable": false,
@@ -2232,7 +2453,24 @@
         },
         "price": "8.0",
         "currency": "EUR",
-        "account_id": 865,
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 72,
+        "title": "Pedal bike"
+      },
+      {
+        "id": 323,
+        "vehicle_type": "bike",
+        "duration": "PT4320M",
+        "free_time": {
+          "bike": "PT10800S"
+        },
+        "price": "8.0",
+        "currency": "EUR",
+        "account_id": 896,
         "tag": null,
         "name": null,
         "auto_renewable": false,
@@ -2249,12 +2487,46 @@
         },
         "price": "10.0",
         "currency": "EUR",
-        "account_id": 865,
+        "account_id": 896,
         "tag": null,
         "name": null,
         "auto_renewable": false,
         "bike_type": "bike",
         "duration_hours": 720,
+        "title": "Pedal bike"
+      },
+      {
+        "id": 324,
+        "vehicle_type": "bike",
+        "duration": "PT43200M",
+        "free_time": {
+          "bike": "PT18000S"
+        },
+        "price": "10.0",
+        "currency": "EUR",
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 720,
+        "title": "Pedal bike"
+      },
+      {
+        "id": 180,
+        "vehicle_type": "bike",
+        "duration": "PT1440M",
+        "free_time": {
+          "bike": "PT86400S"
+        },
+        "price": "15.0",
+        "currency": "EUR",
+        "account_id": 896,
+        "tag": null,
+        "name": null,
+        "auto_renewable": false,
+        "bike_type": "bike",
+        "duration_hours": 24,
         "title": "Pedal bike"
       },
       {
@@ -2266,7 +2538,7 @@
         },
         "price": "15.0",
         "currency": "EUR",
-        "account_id": 865,
+        "account_id": 896,
         "tag": null,
         "name": null,
         "auto_renewable": false,
