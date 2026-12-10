@@ -3617,8 +3617,26 @@
   "Helsinki": {
     "memberships": [
       {
-        "id": 3828,
-        "name": "Donkey Commuter (Special Offer)",
+        "id": 2176,
+        "name": "Pay as you go",
+        "price": 8,
+        "currency": "EUR",
+        "period": "month",
+        "short_description": "Ride for a fixed low price and save up to 85% on rental costs compared to our regular Just Ride pricing",
+        "popular": false,
+        "plan_items": [
+          {
+            "vehicle_type": "bike",
+            "time_limit": null,
+            "custom_price": 2,
+            "custom_step": 1440
+          }
+        ],
+        "yearly_price": 77
+      },
+      {
+        "id": 3500,
+        "name": "Daily Rider",
         "price": 10,
         "currency": "EUR",
         "period": "month",
@@ -3627,11 +3645,30 @@
         "plan_items": [
           {
             "vehicle_type": "bike",
-            "time_limit": 60,
-            "custom_price": null,
-            "custom_step": null
+            "time_limit": 120,
+            "custom_price": 1,
+            "custom_step": 1440
           }
-        ]
+        ],
+        "yearly_price": 102
+      },
+      {
+        "id": 2178,
+        "name": "Commuter",
+        "price": 25,
+        "currency": "EUR",
+        "period": "month",
+        "short_description": "Keep the bike longer and enjoy 12 hours of free time every day",
+        "popular": false,
+        "plan_items": [
+          {
+            "vehicle_type": "bike",
+            "time_limit": 720,
+            "custom_price": 1.5,
+            "custom_step": 1440
+          }
+        ],
+        "yearly_price": 225
       }
     ],
     "justRide": [
@@ -3782,84 +3819,6 @@
       }
     ],
     "justRide": [
-      {
-        "id": 518,
-        "vehicle_type": "bike",
-        "currency": "EUR",
-        "strategy": "per_tier_billing",
-        "reservation_enabled": false,
-        "reservation_fee": null,
-        "reservation_time_minutes": null,
-        "theft_insurance": "2.0",
-        "theft_insurance_factor": "0.15",
-        "theft_insurance_hour_price": 0,
-        "duration": [
-          {
-            "duration_minutes": 60,
-            "price": "2.0",
-            "currency": "EUR",
-            "is_interval_pricing": false,
-            "interval_label": ""
-          },
-          {
-            "duration_minutes": 120,
-            "price": "4.0",
-            "currency": "EUR",
-            "is_interval_pricing": false,
-            "interval_label": ""
-          },
-          {
-            "duration_minutes": 180,
-            "price": "5.0",
-            "currency": "EUR",
-            "is_interval_pricing": false,
-            "interval_label": ""
-          },
-          {
-            "duration_minutes": 240,
-            "price": "6.0",
-            "currency": "EUR",
-            "is_interval_pricing": false,
-            "interval_label": ""
-          },
-          {
-            "duration_minutes": 300,
-            "price": "8.0",
-            "currency": "EUR",
-            "is_interval_pricing": false,
-            "interval_label": ""
-          },
-          {
-            "duration_minutes": 360,
-            "price": "10.0",
-            "currency": "EUR",
-            "is_interval_pricing": false,
-            "interval_label": ""
-          },
-          {
-            "duration_minutes": 420,
-            "price": "12.0",
-            "currency": "EUR",
-            "is_interval_pricing": false,
-            "interval_label": ""
-          },
-          {
-            "duration_minutes": 480,
-            "price": "14.0",
-            "currency": "EUR",
-            "is_interval_pricing": false,
-            "interval_label": ""
-          },
-          {
-            "duration_minutes": 1440,
-            "price": "15.0",
-            "currency": "EUR",
-            "is_interval_pricing": false,
-            "interval_label": ""
-          }
-        ],
-        "additional_day": 15
-      },
       {
         "id": 672,
         "vehicle_type": "ecargo",
