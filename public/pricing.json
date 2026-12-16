@@ -3799,23 +3799,6 @@
             "custom_step": null
           }
         ]
-      },
-      {
-        "id": 3578,
-        "name": "Kausituote 2026",
-        "price": 46,
-        "currency": "EUR",
-        "period": "year",
-        "short_description": "",
-        "popular": false,
-        "plan_items": [
-          {
-            "vehicle_type": "bike",
-            "time_limit": null,
-            "custom_price": null,
-            "custom_step": null
-          }
-        ]
       }
     ],
     "justRide": [
