@@ -2551,58 +2551,55 @@
   "Le Locle": {
     "memberships": [
       {
-        "id": 2176,
-        "name": "Pay as you go",
-        "price": 8,
-        "currency": "EUR",
-        "period": "month",
-        "short_description": "Ride for a fixed low price and save up to 85% on rental costs compared to our regular Just Ride pricing",
-        "popular": false,
-        "plan_items": [
-          {
-            "vehicle_type": "bike",
-            "time_limit": null,
-            "custom_price": 2,
-            "custom_step": 1440
-          }
-        ],
-        "yearly_price": 77
-      },
-      {
-        "id": 3500,
-        "name": "Daily Rider",
-        "price": 10,
-        "currency": "EUR",
-        "period": "month",
+        "id": 3897,
+        "name": "Abonnement Essentiel 2027",
+        "price": 60,
+        "currency": "CHF",
+        "period": "year",
         "short_description": "",
         "popular": false,
         "plan_items": [
           {
             "vehicle_type": "bike",
             "time_limit": 120,
-            "custom_price": 1,
-            "custom_step": 1440
+            "custom_price": null,
+            "custom_step": null
           }
-        ],
-        "yearly_price": 102
+        ]
       },
       {
-        "id": 2178,
-        "name": "Commuter",
-        "price": 25,
-        "currency": "EUR",
-        "period": "month",
-        "short_description": "Keep the bike longer and enjoy 12 hours of free time every day",
+        "id": 3898,
+        "name": "Abonnement Comfort 2027",
+        "price": 100,
+        "currency": "CHF",
+        "period": "year",
+        "short_description": "",
+        "popular": false,
+        "plan_items": [
+          {
+            "vehicle_type": "bike",
+            "time_limit": 240,
+            "custom_price": null,
+            "custom_step": null
+          }
+        ]
+      },
+      {
+        "id": 3899,
+        "name": "Abonnement Premium 2027",
+        "price": 220,
+        "currency": "CHF",
+        "period": "year",
+        "short_description": "",
         "popular": false,
         "plan_items": [
           {
             "vehicle_type": "bike",
             "time_limit": 720,
-            "custom_price": 1.5,
-            "custom_step": 1440
+            "custom_price": null,
+            "custom_step": null
           }
-        ],
-        "yearly_price": 225
+        ]
       }
     ],
     "justRide": [],
@@ -4308,9 +4305,43 @@
         ]
       },
       {
+        "id": 3895,
+        "name": "Abonnement vélo mensuel 1h - Yverdon-les-Bains",
+        "price": 10,
+        "currency": "CHF",
+        "period": "month",
+        "short_description": "",
+        "popular": false,
+        "plan_items": [
+          {
+            "vehicle_type": "bike",
+            "time_limit": null,
+            "custom_price": null,
+            "custom_step": null
+          }
+        ]
+      },
+      {
         "id": 516,
         "name": "Abonnement vélo annuel - 1h - Yverdon-les-Bains",
         "price": 45,
+        "currency": "CHF",
+        "period": "year",
+        "short_description": "",
+        "popular": false,
+        "plan_items": [
+          {
+            "vehicle_type": "bike",
+            "time_limit": null,
+            "custom_price": null,
+            "custom_step": null
+          }
+        ]
+      },
+      {
+        "id": 3896,
+        "name": "Abonnement vélo annuel - 1h - Yverdon-les-Bains",
+        "price": 50,
         "currency": "CHF",
         "period": "year",
         "short_description": "",
