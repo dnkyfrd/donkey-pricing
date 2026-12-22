@@ -2552,10 +2552,10 @@
     "memberships": [
       {
         "id": 3897,
-        "name": "Abonnement Essentiel 2027",
-        "price": 60,
+        "name": "Abonnement Essentiel",
+        "price": 6,
         "currency": "CHF",
-        "period": "year",
+        "period": "month",
         "short_description": "",
         "popular": false,
         "plan_items": [
@@ -2565,31 +2565,15 @@
             "custom_price": null,
             "custom_step": null
           }
-        ]
-      },
-      {
-        "id": 3898,
-        "name": "Abonnement Comfort 2027",
-        "price": 100,
-        "currency": "CHF",
-        "period": "year",
-        "short_description": "",
-        "popular": false,
-        "plan_items": [
-          {
-            "vehicle_type": "bike",
-            "time_limit": 240,
-            "custom_price": null,
-            "custom_step": null
-          }
-        ]
+        ],
+        "yearly_price": 60
       },
       {
         "id": 3899,
-        "name": "Abonnement Premium 2027",
-        "price": 220,
+        "name": "Abonnement Premium",
+        "price": 22,
         "currency": "CHF",
-        "period": "year",
+        "period": "month",
         "short_description": "",
         "popular": false,
         "plan_items": [
@@ -2599,7 +2583,26 @@
             "custom_price": null,
             "custom_step": null
           }
-        ]
+        ],
+        "yearly_price": 220
+      },
+      {
+        "id": 3898,
+        "name": "Abonnement Confort",
+        "price": 120,
+        "currency": "CHF",
+        "period": "month",
+        "short_description": "",
+        "popular": false,
+        "plan_items": [
+          {
+            "vehicle_type": "bike",
+            "time_limit": 240,
+            "custom_price": null,
+            "custom_step": null
+          }
+        ],
+        "yearly_price": 1200
       }
     ],
     "justRide": [],
@@ -4305,43 +4308,9 @@
         ]
       },
       {
-        "id": 3895,
-        "name": "Abonnement vélo mensuel 1h - Yverdon-les-Bains",
-        "price": 10,
-        "currency": "CHF",
-        "period": "month",
-        "short_description": "",
-        "popular": false,
-        "plan_items": [
-          {
-            "vehicle_type": "bike",
-            "time_limit": null,
-            "custom_price": null,
-            "custom_step": null
-          }
-        ]
-      },
-      {
         "id": 516,
         "name": "Abonnement vélo annuel - 1h - Yverdon-les-Bains",
         "price": 45,
-        "currency": "CHF",
-        "period": "year",
-        "short_description": "",
-        "popular": false,
-        "plan_items": [
-          {
-            "vehicle_type": "bike",
-            "time_limit": null,
-            "custom_price": null,
-            "custom_step": null
-          }
-        ]
-      },
-      {
-        "id": 3896,
-        "name": "Abonnement vélo annuel - 1h - Yverdon-les-Bains",
-        "price": 50,
         "currency": "CHF",
         "period": "year",
         "short_description": "",
