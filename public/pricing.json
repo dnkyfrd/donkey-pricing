@@ -2551,24 +2551,6 @@
   "Le Locle": {
     "memberships": [
       {
-        "id": 3897,
-        "name": "Abonnement Essentiel",
-        "price": 6,
-        "currency": "CHF",
-        "period": "month",
-        "short_description": "",
-        "popular": false,
-        "plan_items": [
-          {
-            "vehicle_type": "bike",
-            "time_limit": 120,
-            "custom_price": null,
-            "custom_step": null
-          }
-        ],
-        "yearly_price": 60
-      },
-      {
         "id": 3899,
         "name": "Abonnement Premium",
         "price": 22,
@@ -2585,24 +2567,6 @@
           }
         ],
         "yearly_price": 220
-      },
-      {
-        "id": 3898,
-        "name": "Abonnement Confort",
-        "price": 120,
-        "currency": "CHF",
-        "period": "month",
-        "short_description": "",
-        "popular": false,
-        "plan_items": [
-          {
-            "vehicle_type": "bike",
-            "time_limit": 240,
-            "custom_price": null,
-            "custom_step": null
-          }
-        ],
-        "yearly_price": 1200
       }
     ],
     "justRide": [],
