@@ -4255,23 +4255,6 @@
   "Yverdon-les-Bains": {
     "memberships": [
       {
-        "id": 517,
-        "name": "Abonnement vélo mensuel 1h - Yverdon-les-Bains",
-        "price": 6,
-        "currency": "CHF",
-        "period": "month",
-        "short_description": "",
-        "popular": false,
-        "plan_items": [
-          {
-            "vehicle_type": "bike",
-            "time_limit": null,
-            "custom_price": null,
-            "custom_step": null
-          }
-        ]
-      },
-      {
         "id": 516,
         "name": "Abonnement vélo annuel - 1h - Yverdon-les-Bains",
         "price": 45,
